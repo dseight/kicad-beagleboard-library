@@ -1,0 +1,590 @@
+{
+    "BeagleBoneBlack": {
+        "P8.3": [
+            ["gpmc_ad6", "bidirectional"],
+            ["mmc1_dat6", "bidirectional"],
+            ["gpio1_6", "bidirectional"]
+        ],
+        "P8.4": [
+            ["gpmc_ad7", "bidirectional"],
+            ["mmc1_dat7", "bidirectional"],
+            ["gpio1_7", "bidirectional"]
+        ],
+        "P8.5": [
+            ["gpmc_ad2", "bidirectional"],
+            ["mmc1_dat2", "bidirectional"],
+            ["gpio1_2", "bidirectional"]
+        ],
+        "P8.6": [
+            ["gpmc_ad3", "bidirectional"],
+            ["mmc1_dat3", "bidirectional"],
+            ["gpio1_3", "bidirectional"]
+        ],
+        "P8.7": [
+            ["gpmc_advn_ale", "output"],
+            ["timer4", "bidirectional"],
+            ["gpio2_2", "bidirectional"]
+        ],
+        "P8.8": [
+            ["gpmc_oen_ren", "output"],
+            ["timer7", "bidirectional"],
+            ["gpio2_3", "bidirectional"]
+        ],
+        "P8.9": [
+            ["gpmc_be0n_cle", "output"],
+            ["timer5", "bidirectional"],
+            ["gpio2_5", "bidirectional"]
+        ],
+        "P8.10": [
+            ["gpmc_wen", "output"],
+            ["timer6", "bidirectional"],
+            ["gpio2_4", "bidirectional"]
+        ],
+        "P8.11": [
+            ["gpmc_ad13", "bidirectional"],
+            ["lcd_data18", "output"],
+            ["mmc1_dat5", "bidirectional"],
+            ["mmc2_dat1", "bidirectional"],
+            ["eQEP2B_in", "input"],
+            ["pr1_mii0_txd1", "output"],
+            ["pr1_pru0_pru_r30_15", "output"],
+            ["gpio1_13", "bidirectional"]
+        ],
+        "P8.12": [
+            ["gpmc_ad12", "bidirectional"],
+            ["lcd_data19", "output"],
+            ["mmc1_dat4", "bidirectional"],
+            ["mmc2_dat0", "bidirectional"],
+            ["eQEP2a_in", "input"],
+            ["pr1_mii0_txd2", "output"],
+            ["pr1_pru0_pru_r30_14", "output"],
+            ["gpio1_12", "bidirectional"]
+        ],
+        "P8.13": [
+            ["gpmc_ad9", "bidirectional"],
+            ["lcd_data22", "output"],
+            ["mmc1_dat1", "bidirectional"],
+            ["mmc2_dat5", "bidirectional"],
+            ["ehrpwm2B", "output"],
+            ["pr1_mii0_col", "input"],
+            ["gpio0_23", "bidirectional"]
+        ],
+        "P8.14": [
+            ["gpmc_ad10", "bidirectional"],
+            ["lcd_data21", "output"],
+            ["mmc1_dat2", "bidirectional"],
+            ["mmc2_dat6", "bidirectional"],
+            ["ehrpwm2_tripzone_in", "input"],
+            ["pr1_mii0_txen", "output"],
+            ["gpio0_26", "bidirectional"]
+        ],
+        "P8.15": [
+            ["gpmc_ad15", "bidirectional"],
+            ["lcd_data16", "output"],
+            ["mmc1_dat7", "bidirectional"],
+            ["mmc2_dat3", "bidirectional"],
+            ["eQEP2_strobe", "bidirectional"],
+            ["pr1_pru0_pru_r31_15", "bidirectional"],
+            ["pr1_pru0_pru_r31_15", "input"],
+            ["gpio1_15", "bidirectional"]
+        ],
+        "P8.16": [
+            ["gpmc_ad14", "bidirectional"],
+            ["lcd_data17", "output"],
+            ["mmc1_dat6", "bidirectional"],
+            ["mmc2_dat2", "bidirectional"],
+            ["eQEP2_index", "bidirectional"],
+            ["pr1_mii0_txd0", "output"],
+            ["pr1_pru0_pru_r31_14", "input"],
+            ["gpio1_14", "bidirectional"]
+        ],
+        "P8.17": [
+            ["gpmc_ad11", "bidirectional"],
+            ["lcd_data20", "output"],
+            ["mmc1_dat3", "bidirectional"],
+            ["mmc2_dat7", "bidirectional"],
+            ["ehrpwm0_synco", "output"],
+            ["pr1_mii0_txd3", "output"],
+            ["gpio0_27", "bidirectional"]
+        ],
+        "P8.18": [
+            ["gpmc_clk", "bidirectional"],
+            ["lcd_memory_clk", "output"],
+            ["gpmc_wait1", "input"],
+            ["mmc2_clk", "bidirectional"],
+            ["pr1_mii1_crs", "input"],
+            ["pr1_mdio_mdclk", "output"],
+            ["mcasp0_fsr", "bidirectional"],
+            ["gpio2_1", "bidirectional"]
+        ],
+        "P8.19": [
+            ["gpmc_ad8", "bidirectional"],
+            ["lcd_data23", "output"],
+            ["mmc1_dat0", "bidirectional"],
+            ["mmc2_dat4", "bidirectional"],
+            ["ehrpwm2A", "output"],
+            ["pr1_mii_mt0_clk", "input"],
+            ["gpio0_22", "bidirectional"]
+        ],
+        "P8.20": [
+            ["gpmc_csn2", "output"],
+            ["gpmc_be1n", "output"],
+            ["mmc1_cmd", "bidirectional"],
+            ["pr1_edio_data_in7", "input"],
+            ["pr1_edio_data_out7", "output"],
+            ["pr1_pru1_pru_r30_13", "output"],
+            ["pr1_pru1_pru_r31_13", "input"],
+            ["gpio1_31", "bidirectional"]
+        ],
+        "P8.21": [
+            ["gpmc_csn1", "output"],
+            ["gpmc_clk", "bidirectional"],
+            ["mmc1_clk", "bidirectional"],
+            ["pr1_edio_data_in6", "input"],
+            ["pr1_edio_data_out6", "output"],
+            ["pr1_pru1_pru_r30_12", "output"],
+            ["pr1_pru1_pru_r31_12", "input"],
+            ["gpio1_30", "bidirectional"]
+        ],
+        "P8.22": [
+            ["gpmc_ad5", "bidirectional"],
+            ["mmc1_dat5", "bidirectional"],
+            ["gpio1_5", "bidirectional"]
+        ],
+        "P8.23": [
+            ["gpmc_ad4", "bidirectional"],
+            ["mmc1_dat4", "bidirectional"],
+            ["gpio1_4", "bidirectional"]
+        ],
+        "P8.24": [
+            ["gpmc_ad1", "bidirectional"],
+            ["mmc1_dat1", "bidirectional"],
+            ["gpio1_1", "bidirectional"]
+        ],
+        "P8.25": [
+            ["gpmc_ad0", "bidirectional"],
+            ["mmc1_dat0", "bidirectional"],
+            ["gpio1_0", "bidirectional"]
+        ],
+        "P8.26": [
+            ["gpmc_csn0", "output"],
+            ["gpio1_29", "bidirectional"]
+        ],
+        "P8.27": [
+            ["lcd_vsync", "output"],
+            ["gpmc_a8", "output"],
+            ["gpmc_a1", "output"],
+            ["pr1_edio_data_in2", "input"],
+            ["pr1_edio_data_out2", "output"],
+            ["pr1_pru1_pru_r30_8", "output"],
+            ["pr1_pru1_pru_r31_8", "input"],
+            ["gpio2_22", "bidirectional"]
+        ],
+        "P8.28": [
+            ["lcd_pclk", "output"],
+            ["gpmc_a10", "output"],
+            ["pr1_mii0_crs", "input"],
+            ["pr1_edio_data_in4", "input"],
+            ["pr1_edio_data_out4", "output"],
+            ["pr1_pru1_pru_r30_10", "output"],
+            ["pr1_pru1_pru_r31_10", "input"],
+            ["gpio2_24", "bidirectional"]
+        ],
+        "P8.29": [
+            ["lcd_hsync", "output"],
+            ["gpmc_a9", "output"],
+            ["gpmc_a2", "output"],
+            ["pr1_edio_data_in3", "input"],
+            ["pr1_edio_data_out3", "output"],
+            ["pr1_pru1_pru_r30_9", "output"],
+            ["pr1_pru1_pru_r31_9", "input"],
+            ["gpio2_23", "bidirectional"]
+        ],
+        "P8.30": [
+            ["lcd_ac_bias_en", "output"],
+            ["gpmc_a11", "output"],
+            ["pr1_mii1_crs", "input"],
+            ["pr1_edio_data_in5", "input"],
+            ["pr1_edio_data_out5", "output"],
+            ["pr1_pru1_pru_r30_11", "output"],
+            ["pr1_pru1_pru_r31_11", "input"],
+            ["gpio2_25", "bidirectional"]
+        ],
+        "P8.31": [
+            ["lcd_data14", "bidirectional"],
+            ["gpmc_a18", "output"],
+            ["eQEP1_index", "bidirectional"],
+            ["mcasp0_axr1", "bidirectional"],
+            ["uart5_rxd", "input"],
+            ["pr1_mii_mr0_clk", "input"],
+            ["uart5_ctsn", "input"],
+            ["gpio0_10", "bidirectional"]
+        ],
+        "P8.32": [
+            ["lcd_data15", "bidirectional"],
+            ["gpmc_a19", "output"],
+            ["eQEP1_strobe", "bidirectional"],
+            ["mcasp0_ahclkx", "bidirectional"],
+            ["mcasp0_axr3", "bidirectional"],
+            ["pr1_mii0_rxdv", "input"],
+            ["uart5_rtsn", "output"],
+            ["gpio0_11", "bidirectional"]
+        ],
+        "P8.33": [
+            ["lcd_data13", "bidirectional"],
+            ["gpmc_a17", "output"],
+            ["eQEP1B_in", "input"],
+            ["mcasp0_fsr", "bidirectional"],
+            ["mcasp0_axr3", "bidirectional"],
+            ["pr1_mii0_rxer", "input"],
+            ["uart4_rtsn", "output"],
+            ["gpio0_9", "bidirectional"]
+        ],
+        "P8.34": [
+            ["lcd_data11", "bidirectional"],
+            ["gpmc_a15", "output"],
+            ["ehrpwm1B", "output"],
+            ["mcasp0_ahclkr", "bidirectional"],
+            ["mcasp0_axr2", "bidirectional"],
+            ["pr1_mii0_rxd0", "input"],
+            ["uart3_rtsn", "output"],
+            ["gpio2_17", "bidirectional"]
+        ],
+        "P8.35": [
+            ["lcd_data12", "bidirectional"],
+            ["gpmc_a16", "output"],
+            ["eQEP1A_in", "input"],
+            ["mcasp0_aclkr", "bidirectional"],
+            ["mcasp0_axr2", "bidirectional"],
+            ["pr1_mii0_rxlink", "input"],
+            ["uart4_ctsn", "input"],
+            ["gpio0_8", "bidirectional"]
+        ],
+        "P8.36": [
+            ["lcd_data10", "bidirectional"],
+            ["gpmc_a14", "output"],
+            ["ehrpwm1A", "output"],
+            ["mcasp0_axr0", "bidirectional"],
+            ["pr1_mii0_rxd1", "input"],
+            ["uart3_ctsn", "input"],
+            ["gpio2_16", "bidirectional"]
+        ],
+        "P8.37": [
+            ["lcd_data8", "bidirectional"],
+            ["gpmc_a12", "output"],
+            ["ehrpwm1_tripzone_in", "input"],
+            ["mcasp0_aclkx", "bidirectional"],
+            ["uart5_txd", "output"],
+            ["pr1_mii0_rxd3", "input"],
+            ["uart2_ctsn", "input"],
+            ["gpio2_14", "bidirectional"]
+        ],
+        "P8.38": [
+            ["lcd_data9", "bidirectional"],
+            ["gpmc_a13", "output"],
+            ["ehrpwm0_synco", "output"],
+            ["mcasp0_fsx", "bidirectional"],
+            ["uart5_rxd", "input"],
+            ["pr1_mii0_rxd2", "input"],
+            ["uart2_rtsn", "output"],
+            ["gpio2_15", "bidirectional"]
+        ],
+        "P8.39": [
+            ["lcd_data6", "bidirectional"],
+            ["gpmc_a6", "output"],
+            ["pr1_edio_data_in6", "input"],
+            ["eQEP2_index", "bidirectional"],
+            ["pr1_edio_data_out6", "output"],
+            ["pr1_pru1_pru_r30_6", "output"],
+            ["pr1_pru1_pru_r31_6", "input"],
+            ["gpio2_12", "bidirectional"]
+        ],
+        "P8.40": [
+            ["lcd_data7", "bidirectional"],
+            ["gpmc_a7", "output"],
+            ["pr1_edio_data_in7", "input"],
+            ["eQEP2_strobe", "bidirectional"],
+            ["pr1_edio_data_out7", "output"],
+            ["pr1_pru1_pru_r30_7", "output"],
+            ["pr1_pru1_pru_r31_7", "input"],
+            ["gpio2_13", "bidirectional"]
+        ],
+        "P8.41": [
+            ["lcd_data4", "bidirectional"],
+            ["gpmc_a4", "output"],
+            ["pr1_mii0_txd1", "output"],
+            ["eQEP2A_in", "input"],
+            ["pr1_pru1_pru_r30_4", "output"],
+            ["pr1_pru1_pru_r31_4", "input"],
+            ["gpio2_10", "bidirectional"]
+        ],
+        "P8.42": [
+            ["lcd_data5", "bidirectional"],
+            ["gpmc_a5", "output"],
+            ["pr1_mii0_txd0", "output"],
+            ["eQEP2B_in", "input"],
+            ["pr1_pru1_pru_r30_5", "output"],
+            ["pr1_pru1_pru_r31_5", "input"],
+            ["gpio2_11", "bidirectional"]
+        ],
+        "P8.43": [
+            ["lcd_data2", "bidirectional"],
+            ["gpmc_a2", "output"],
+            ["ehrpwm2_tripzone_input", "input"],
+            ["pr1_pru1_pru_r30_2", "output"],
+            ["pr1_pru1_pru_r31_2", "input"],
+            ["gpio2_8", "bidirectional"]
+        ],
+        "P8.44": [
+            ["lcd_data3", "bidirectional"],
+            ["gpmc_a3", "output"],
+            ["pr1_mii0_txd2", "output"],
+            ["ehrpwm0_synco", "output"],
+            ["pr1_pru1_pru_r30_3", "output"],
+            ["pr1_pru1_pru_r31_3", "input"],
+            ["gpio2_9", "bidirectional"]
+        ],
+        "P8.45": [
+            ["lcd_data0", "bidirectional"],
+            ["gpmc_a0", "output"],
+            ["pr1_mii_mt0_clk", "input"],
+            ["ehrpwm2A", "output"],
+            ["pr1_pru1_pru_r30_0", "output"],
+            ["pr1_pru1_pru_r31_0", "input"],
+            ["gpio2_6", "bidirectional"]
+        ],
+        "P8.46": [
+            ["lcd_data1", "bidirectional"],
+            ["gpmc_a1", "output"],
+            ["pr1_mii0_txen", "output"],
+            ["ehrpwm2B", "output"],
+            ["pr1_pru1_pru_r30_1", "output"],
+            ["pr1_pru1_pru_r31_1", "input"],
+            ["gpio2_7", "bidirectional"]
+        ],
+        "P9.11": [
+            ["gpmc_wait0", "input"],
+            ["gmii2_crs", "input"],
+            ["gpmc_csn4", "output"],
+            ["rmii2_crs_dv", "input"],
+            ["mmc1_sdcd", "input"],
+            ["pr1_mii1_col", "input"],
+            ["uart4_rxd", "input"],
+            ["gpio0_30", "bidirectional"]
+        ],
+        "P9.12": [
+            ["gpmc_be1n", "output"],
+            ["gmii2_col", "input"],
+            ["gpmc_csn6", "output"],
+            ["mmc2_dat3", "bidirectional"],
+            ["gpmc_dir", "output"],
+            ["pr1_mii1_rxlink", "input"],
+            ["mcasp0_aclkr", "bidirectional"],
+            ["gpio1_28", "bidirectional"]
+        ],
+        "P9.13": [
+            ["gpmc_wpn", "output"],
+            ["gmii2_rxerr", "input"],
+            ["gpmc_csn5", "output"],
+            ["rmii2_rxerr", "input"],
+            ["mmc2_sdcd", "input"],
+            ["pr1_mii1_txen", "output"],
+            ["uart4_txd", "output"],
+            ["gpio0_31", "bidirectional"]
+        ],
+        "P9.14": [
+            ["gpmc_a2", "output"],
+            ["gmii2_txd3", "output"],
+            ["rgmii2_td3", "output"],
+            ["mmc2_dat1", "bidirectional"],
+            ["gpmc_a18", "output"],
+            ["pr1_mii1_txd2", "output"],
+            ["ehrpwm1A", "output"],
+            ["gpio1_18", "bidirectional"]
+        ],
+        "P9.15": [
+            ["gpmc_a0", "output"],
+            ["gmii2_txen", "output"],
+            ["rmii2_tctl", "output"],
+            ["rmii2_txen", "output"],
+            ["gpmc_a16", "output"],
+            ["pr1_mii_mt1_clk", "input"],
+            ["ehrpwm1_tripzone_input", "input"],
+            ["gpio1_16", "bidirectional"]
+        ],
+        "P9.16": [
+            ["gpmc_a3", "output"],
+            ["gmii2_txd2", "output"],
+            ["rgmii2_td2", "output"],
+            ["mmc2_dat2", "bidirectional"],
+            ["gpmc_a19", "output"],
+            ["pr1_mii1_txd1", "output"],
+            ["ehrpwm1B", "output"],
+            ["gpio1_19", "bidirectional"]
+        ],
+        "P9.17": [
+            ["spi0_cs0", "bidirectional"],
+            ["mmc2_sdwp", "input"],
+            ["I2C1_SCL", "bidirectional"],
+            ["ehrpwm0_synci", "input"],
+            ["pr1_uart0_txd", "output"],
+            ["pr1_edio_data_in1", "input"],
+            ["pr1_edio_data_out1", "output"],
+            ["gpio0_5", "bidirectional"]
+        ],
+        "P9.18": [
+            ["spi0_d1", "bidirectional"],
+            ["mmc1_sdwp", "input"],
+            ["I2C1_SDA", "bidirectional"],
+            ["ehrpwm0_tripzone_input", "input"],
+            ["pr1_uart0_rxd", "input"],
+            ["pr1_edio_data_in0", "input"],
+            ["pr1_edio_data_out0", "output"],
+            ["gpio0_4", "bidirectional"]
+        ],
+        "P9.19": [
+            ["uart1_rtsn", "output"],
+            ["timer5", "bidirectional"],
+            ["dcan0_rx", "input"],
+            ["I2C2_SCL", "bidirectional"],
+            ["spi1_cs1", "bidirectional"],
+            ["pr1_uart0_rts_n", "output"],
+            ["pr1_edc_latch1_in", "input"],
+            ["gpio0_13", "bidirectional"]
+        ],
+        "P9.20": [
+            ["uart1_ctsn", "input"],
+            ["timer6", "bidirectional"],
+            ["dcan0_tx", "output"],
+            ["I2C2_SDA", "bidirectional"],
+            ["spi1_cs0", "bidirectional"],
+            ["pr1_uart0_cts_n", "input"],
+            ["pr1_edc_latch0_in", "input"],
+            ["gpio0_12", "bidirectional"]
+        ],
+        "P9.21": [
+            ["spi0_d0", "bidirectional"],
+            ["uart2_txd", "output"],
+            ["I2C2_SCL", "bidirectional"],
+            ["ehrpwm0B", "output"],
+            ["pr1_uart0_rts_n", "output"],
+            ["pr1_edio_latch_in", "input"],
+            ["EMU3", "bidirectional"],
+            ["gpio0_3", "bidirectional"]
+        ],
+        "P9.22": [
+            ["spi0_sclk", "bidirectional"],
+            ["uart2_rxd", "input"],
+            ["I2C2_SDA", "bidirectional"],
+            ["ehrpwm0A", "output"],
+            ["pr1_uart0_cts_n", "input"],
+            ["pr1_edio_sof", "output"],
+            ["EMU2", "bidirectional"],
+            ["gpio0_2", "bidirectional"]
+        ],
+        "P9.23": [
+            ["gpmc_a1", "output"],
+            ["gmii2_rxdv", "input"],
+            ["rgmii2_rctl", "input"],
+            ["mmc2_dat0", "bidirectional"],
+            ["gpmc_a17", "output"],
+            ["pr1_mii1_txd3", "output"],
+            ["ehrpwm0_synco", "output"],
+            ["gpio1_17", "bidirectional"]
+        ],
+        "P9.24": [
+            ["uart1_txd", "output"],
+            ["mmc2_sdwp", "input"],
+            ["dcan1_rx", "input"],
+            ["I2C1_SCL", "bidirectional"],
+            ["pr1_uart0_txd", "output"],
+            ["pr1_pru0_pru_r31_16", "input"],
+            ["gpio0_15", "bidirectional"]
+        ],
+        "P9.25": [
+            ["mcasp0_ahclkx", "bidirectional"],
+            ["eQEP0_strobe", "bidirectional"],
+            ["mcasp0_axr3", "bidirectional"],
+            ["mcasp1_axr1", "bidirectional"],
+            ["EMU4", "bidirectional"],
+            ["pr1_pru0_pru_r30_7", "output"],
+            ["pr1_pru0_pru_r31_7", "input"],
+            ["gpio3_21", "bidirectional"]
+        ],
+        "P9.26": [
+            ["uart1_rxd", "input"],
+            ["mmc1_sdwp", "input"],
+            ["dcan1_tx", "output"],
+            ["I2C1_SDA", "bidirectional"],
+            ["pr1_uart0_rxd", "input"],
+            ["pr1_pru1_pru_r31_16", "input"],
+            ["gpio0_14", "bidirectional"]
+        ],
+        "P9.27": [
+            ["mcasp0_fsr", "bidirectional"],
+            ["eQEP0B_in", "input"],
+            ["mcasp0_axr3", "bidirectional"],
+            ["mcasp1_fsx", "bidirectional"],
+            ["EMU2", "bidirectional"],
+            ["pr1_pru0_pru_r30_5", "output"],
+            ["pr1_pru0_pru_r31_5", "input"],
+            ["gpio3_19", "bidirectional"]
+        ],
+        "P9.28": [
+            ["mcasp0_ahclkr", "bidirectional"],
+            ["ehrpwm0_synci", "input"],
+            ["mcasp0_axr2", "bidirectional"],
+            ["spi1_cs0", "bidirectional"],
+            ["eCAP2_in_PWM2_out", "bidirectional"],
+            ["pr1_pru0_pru_r30_3", "output"],
+            ["pr1_pru0_pru_r31_3", "input"],
+            ["gpio3_17", "bidirectional"]
+        ],
+        "P9.29": [
+            ["mcasp0_fsx", "bidirectional"],
+            ["ehrpwm0B", "output"],
+            ["spi1_d0", "bidirectional"],
+            ["mmc1_sdcd", "input"],
+            ["pr1_pru0_pru_r30_1", "output"],
+            ["pr1_pru0_pru_r31_1", "input"],
+            ["gpio3_15", "bidirectional"]
+        ],
+        "P9.30": [
+            ["mcasp0_axr0", "bidirectional"],
+            ["ehrpwm0_tripzone_input", "input"],
+            ["spi1_d1", "bidirectional"],
+            ["mmc2_sdcd", "input"],
+            ["pr1_pru0_pru_r30_2", "output"],
+            ["pr1_pru0_pru_r31_2", "input"],
+            ["gpio3_16", "bidirectional"]
+        ],
+        "P9.31": [
+            ["mcasp0_aclkx", "bidirectional"],
+            ["ehrpwm0A", "output"],
+            ["spi1_sclk", "bidirectional"],
+            ["mmc0_sdcd", "input"],
+            ["pr1_pru0_pru_r30_0", "output"],
+            ["pr1_pru0_pru_r31_0", "input"],
+            ["gpio3_14", "bidirectional"]
+        ],
+        "P9.41": [
+            ["xdma_event_intr1", "input"],
+            ["tclkin", "input"],
+            ["clkout2", "output"],
+            ["timer7", "bidirectional"],
+            ["pr1_pru0_pru_r31_16", "input"],
+            ["EMU3", "bidirectional"],
+            ["gpio0_20", "bidirectional"]
+        ],
+        "P9.42": [
+            ["eCAP0_in_PWM0_out", "bidirectional"],
+            ["uart3_txd", "output"],
+            ["spi1_cs1", "bidirectional"],
+            ["pr1_ecap0_ecap_capin_apwm_o", "bidirectional"],
+            ["spi1_sclk", "bidirectional"],
+            ["mmc0_sdwp", "input"],
+            ["xdma_event_intr2", "input"],
+            ["gpio0_7", "bidirectional"]
+        ]
+    }
+}

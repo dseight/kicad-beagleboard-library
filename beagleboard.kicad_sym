@@ -1,0 +1,3906 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "BeagleBoneBlack"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "A"
+			(at -22.86 -62.484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BeagleBone Black"
+			(at 20.828 -62.738 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://docs.beagleboard.org/beaglebone-black.pdf"
+			(at -0.254 -2.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Singleboard computer, AM335x SoC, 512MB RAM"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "beagleboard beagleboneblack bbb"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "BeagleBoneBlack_0_0"
+			(pin bidirectional line
+				(at 25.4 53.34 180)
+				(length 2.54)
+				(name "P8.3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_6" bidirectional line)
+				(alternate "gpmc_ad6" bidirectional line)
+				(alternate "mmc1_dat6" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 50.8 180)
+				(length 2.54)
+				(name "P8.4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_7" bidirectional line)
+				(alternate "gpmc_ad7" bidirectional line)
+				(alternate "mmc1_dat7" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 48.26 180)
+				(length 2.54)
+				(name "P8.5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_2" bidirectional line)
+				(alternate "gpmc_ad2" bidirectional line)
+				(alternate "mmc1_dat2" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 45.72 180)
+				(length 2.54)
+				(name "P8.6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_3" bidirectional line)
+				(alternate "gpmc_ad3" bidirectional line)
+				(alternate "mmc1_dat3" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 43.18 180)
+				(length 2.54)
+				(name "P8.7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_2" bidirectional line)
+				(alternate "gpmc_advn_ale" output line)
+				(alternate "timer4" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 40.64 180)
+				(length 2.54)
+				(name "P8.8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_3" bidirectional line)
+				(alternate "gpmc_oen_ren" output line)
+				(alternate "timer7" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 38.1 180)
+				(length 2.54)
+				(name "P8.9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_5" bidirectional line)
+				(alternate "gpmc_be0n_cle" output line)
+				(alternate "timer5" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 35.56 180)
+				(length 2.54)
+				(name "P8.10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_4" bidirectional line)
+				(alternate "gpmc_wen" output line)
+				(alternate "timer6" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 33.02 180)
+				(length 2.54)
+				(name "P8.11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2B_in" input line)
+				(alternate "gpio1_13" bidirectional line)
+				(alternate "gpmc_ad13" bidirectional line)
+				(alternate "lcd_data18" output line)
+				(alternate "mmc1_dat5" bidirectional line)
+				(alternate "mmc2_dat1" bidirectional line)
+				(alternate "pr1_mii0_txd1" output line)
+				(alternate "pr1_pru0_pru_r30_15" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 30.48 180)
+				(length 2.54)
+				(name "P8.12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2a_in" input line)
+				(alternate "gpio1_12" bidirectional line)
+				(alternate "gpmc_ad12" bidirectional line)
+				(alternate "lcd_data19" output line)
+				(alternate "mmc1_dat4" bidirectional line)
+				(alternate "mmc2_dat0" bidirectional line)
+				(alternate "pr1_mii0_txd2" output line)
+				(alternate "pr1_pru0_pru_r30_14" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 27.94 180)
+				(length 2.54)
+				(name "P8.13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm2B" output line)
+				(alternate "gpio0_23" bidirectional line)
+				(alternate "gpmc_ad9" bidirectional line)
+				(alternate "lcd_data22" output line)
+				(alternate "mmc1_dat1" bidirectional line)
+				(alternate "mmc2_dat5" bidirectional line)
+				(alternate "pr1_mii0_col" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 25.4 180)
+				(length 2.54)
+				(name "P8.14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm2_tripzone_in" input line)
+				(alternate "gpio0_26" bidirectional line)
+				(alternate "gpmc_ad10" bidirectional line)
+				(alternate "lcd_data21" output line)
+				(alternate "mmc1_dat2" bidirectional line)
+				(alternate "mmc2_dat6" bidirectional line)
+				(alternate "pr1_mii0_txen" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 22.86 180)
+				(length 2.54)
+				(name "P8.15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2_strobe" bidirectional line)
+				(alternate "gpio1_15" bidirectional line)
+				(alternate "gpmc_ad15" bidirectional line)
+				(alternate "lcd_data16" output line)
+				(alternate "mmc1_dat7" bidirectional line)
+				(alternate "mmc2_dat3" bidirectional line)
+				(alternate "pr1_pru0_pru_r31_15" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 20.32 180)
+				(length 2.54)
+				(name "P8.16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2_index" bidirectional line)
+				(alternate "gpio1_14" bidirectional line)
+				(alternate "gpmc_ad14" bidirectional line)
+				(alternate "lcd_data17" output line)
+				(alternate "mmc1_dat6" bidirectional line)
+				(alternate "mmc2_dat2" bidirectional line)
+				(alternate "pr1_mii0_txd0" output line)
+				(alternate "pr1_pru0_pru_r31_14" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 17.78 180)
+				(length 2.54)
+				(name "P8.17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm0_synco" output line)
+				(alternate "gpio0_27" bidirectional line)
+				(alternate "gpmc_ad11" bidirectional line)
+				(alternate "lcd_data20" output line)
+				(alternate "mmc1_dat3" bidirectional line)
+				(alternate "mmc2_dat7" bidirectional line)
+				(alternate "pr1_mii0_txd3" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 15.24 180)
+				(length 2.54)
+				(name "P8.18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_1" bidirectional line)
+				(alternate "gpmc_clk" bidirectional line)
+				(alternate "gpmc_wait1" input line)
+				(alternate "lcd_memory_clk" output line)
+				(alternate "mcasp0_fsr" bidirectional line)
+				(alternate "mmc2_clk" bidirectional line)
+				(alternate "pr1_mdio_mdclk" output line)
+				(alternate "pr1_mii1_crs" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 12.7 180)
+				(length 2.54)
+				(name "P8.19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm2A" output line)
+				(alternate "gpio0_22" bidirectional line)
+				(alternate "gpmc_ad8" bidirectional line)
+				(alternate "lcd_data23" output line)
+				(alternate "mmc1_dat0" bidirectional line)
+				(alternate "mmc2_dat4" bidirectional line)
+				(alternate "pr1_mii_mt0_clk" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 10.16 180)
+				(length 2.54)
+				(name "P8.20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_31" bidirectional line)
+				(alternate "gpmc_be1n" output line)
+				(alternate "gpmc_csn2" output line)
+				(alternate "mmc1_cmd" bidirectional line)
+				(alternate "pr1_edio_data_in7" input line)
+				(alternate "pr1_edio_data_out7" output line)
+				(alternate "pr1_pru1_pru_r30_13" output line)
+				(alternate "pr1_pru1_pru_r31_13" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 7.62 180)
+				(length 2.54)
+				(name "P8.21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_30" bidirectional line)
+				(alternate "gpmc_clk" bidirectional line)
+				(alternate "gpmc_csn1" output line)
+				(alternate "mmc1_clk" bidirectional line)
+				(alternate "pr1_edio_data_in6" input line)
+				(alternate "pr1_edio_data_out6" output line)
+				(alternate "pr1_pru1_pru_r30_12" output line)
+				(alternate "pr1_pru1_pru_r31_12" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 5.08 180)
+				(length 2.54)
+				(name "P8.22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_5" bidirectional line)
+				(alternate "gpmc_ad5" bidirectional line)
+				(alternate "mmc1_dat5" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 2.54 180)
+				(length 2.54)
+				(name "P8.23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_4" bidirectional line)
+				(alternate "gpmc_ad4" bidirectional line)
+				(alternate "mmc1_dat4" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 0 180)
+				(length 2.54)
+				(name "P8.24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_1" bidirectional line)
+				(alternate "gpmc_ad1" bidirectional line)
+				(alternate "mmc1_dat1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 -2.54 180)
+				(length 2.54)
+				(name "P8.25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_0" bidirectional line)
+				(alternate "gpmc_ad0" bidirectional line)
+				(alternate "mmc1_dat0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 -5.08 180)
+				(length 2.54)
+				(name "P8.26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio1_29" bidirectional line)
+				(alternate "gpmc_csn0" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -7.62 180)
+				(length 2.54)
+				(name "P8.27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_22" bidirectional line)
+				(alternate "gpmc_a1" output line)
+				(alternate "gpmc_a8" output line)
+				(alternate "lcd_vsync" output line)
+				(alternate "pr1_edio_data_in2" input line)
+				(alternate "pr1_edio_data_out2" output line)
+				(alternate "pr1_pru1_pru_r30_8" output line)
+				(alternate "pr1_pru1_pru_r31_8" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -10.16 180)
+				(length 2.54)
+				(name "P8.28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_24" bidirectional line)
+				(alternate "gpmc_a10" output line)
+				(alternate "lcd_pclk" output line)
+				(alternate "pr1_edio_data_in4" input line)
+				(alternate "pr1_edio_data_out4" output line)
+				(alternate "pr1_mii0_crs" input line)
+				(alternate "pr1_pru1_pru_r30_10" output line)
+				(alternate "pr1_pru1_pru_r31_10" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -12.7 180)
+				(length 2.54)
+				(name "P8.29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_23" bidirectional line)
+				(alternate "gpmc_a2" output line)
+				(alternate "gpmc_a9" output line)
+				(alternate "lcd_hsync" output line)
+				(alternate "pr1_edio_data_in3" input line)
+				(alternate "pr1_edio_data_out3" output line)
+				(alternate "pr1_pru1_pru_r30_9" output line)
+				(alternate "pr1_pru1_pru_r31_9" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -15.24 180)
+				(length 2.54)
+				(name "P8.30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gpio2_25" bidirectional line)
+				(alternate "gpmc_a11" output line)
+				(alternate "lcd_ac_bias_en" output line)
+				(alternate "pr1_edio_data_in5" input line)
+				(alternate "pr1_edio_data_out5" output line)
+				(alternate "pr1_mii1_crs" input line)
+				(alternate "pr1_pru1_pru_r30_11" output line)
+				(alternate "pr1_pru1_pru_r31_11" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -17.78 180)
+				(length 2.54)
+				(name "P8.31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP1_index" bidirectional line)
+				(alternate "gpio0_10" bidirectional line)
+				(alternate "gpmc_a18" output line)
+				(alternate "lcd_data14" bidirectional line)
+				(alternate "mcasp0_axr1" bidirectional line)
+				(alternate "pr1_mii_mr0_clk" input line)
+				(alternate "uart5_ctsn" input line)
+				(alternate "uart5_rxd" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -20.32 180)
+				(length 2.54)
+				(name "P8.32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP1_strobe" bidirectional line)
+				(alternate "gpio0_11" bidirectional line)
+				(alternate "gpmc_a19" output line)
+				(alternate "lcd_data15" bidirectional line)
+				(alternate "mcasp0_ahclkx" bidirectional line)
+				(alternate "mcasp0_axr3" bidirectional line)
+				(alternate "pr1_mii0_rxdv" input line)
+				(alternate "uart5_rtsn" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -22.86 180)
+				(length 2.54)
+				(name "P8.33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP1B_in" input line)
+				(alternate "gpio0_9" bidirectional line)
+				(alternate "gpmc_a17" output line)
+				(alternate "lcd_data13" bidirectional line)
+				(alternate "mcasp0_axr3" bidirectional line)
+				(alternate "mcasp0_fsr" bidirectional line)
+				(alternate "pr1_mii0_rxer" input line)
+				(alternate "uart4_rtsn" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -25.4 180)
+				(length 2.54)
+				(name "P8.34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm1B" output line)
+				(alternate "gpio2_17" bidirectional line)
+				(alternate "gpmc_a15" output line)
+				(alternate "lcd_data11" bidirectional line)
+				(alternate "mcasp0_ahclkr" bidirectional line)
+				(alternate "mcasp0_axr2" bidirectional line)
+				(alternate "pr1_mii0_rxd0" input line)
+				(alternate "uart3_rtsn" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -27.94 180)
+				(length 2.54)
+				(name "P8.35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP1A_in" input line)
+				(alternate "gpio0_8" bidirectional line)
+				(alternate "gpmc_a16" output line)
+				(alternate "lcd_data12" bidirectional line)
+				(alternate "mcasp0_aclkr" bidirectional line)
+				(alternate "mcasp0_axr2" bidirectional line)
+				(alternate "pr1_mii0_rxlink" input line)
+				(alternate "uart4_ctsn" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -30.48 180)
+				(length 2.54)
+				(name "P8.36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm1A" output line)
+				(alternate "gpio2_16" bidirectional line)
+				(alternate "gpmc_a14" output line)
+				(alternate "lcd_data10" bidirectional line)
+				(alternate "mcasp0_axr0" bidirectional line)
+				(alternate "pr1_mii0_rxd1" input line)
+				(alternate "uart3_ctsn" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -33.02 180)
+				(length 2.54)
+				(name "P8.37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm1_tripzone_in" input line)
+				(alternate "gpio2_14" bidirectional line)
+				(alternate "gpmc_a12" output line)
+				(alternate "lcd_data8" bidirectional line)
+				(alternate "mcasp0_aclkx" bidirectional line)
+				(alternate "pr1_mii0_rxd3" input line)
+				(alternate "uart2_ctsn" input line)
+				(alternate "uart5_txd" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -35.56 180)
+				(length 2.54)
+				(name "P8.38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm0_synco" output line)
+				(alternate "gpio2_15" bidirectional line)
+				(alternate "gpmc_a13" output line)
+				(alternate "lcd_data9" bidirectional line)
+				(alternate "mcasp0_fsx" bidirectional line)
+				(alternate "pr1_mii0_rxd2" input line)
+				(alternate "uart2_rtsn" output line)
+				(alternate "uart5_rxd" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -38.1 180)
+				(length 2.54)
+				(name "P8.39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2_index" bidirectional line)
+				(alternate "gpio2_12" bidirectional line)
+				(alternate "gpmc_a6" output line)
+				(alternate "lcd_data6" bidirectional line)
+				(alternate "pr1_edio_data_in6" input line)
+				(alternate "pr1_edio_data_out6" output line)
+				(alternate "pr1_pru1_pru_r30_6" output line)
+				(alternate "pr1_pru1_pru_r31_6" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -40.64 180)
+				(length 2.54)
+				(name "P8.40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2_strobe" bidirectional line)
+				(alternate "gpio2_13" bidirectional line)
+				(alternate "gpmc_a7" output line)
+				(alternate "lcd_data7" bidirectional line)
+				(alternate "pr1_edio_data_in7" input line)
+				(alternate "pr1_edio_data_out7" output line)
+				(alternate "pr1_pru1_pru_r30_7" output line)
+				(alternate "pr1_pru1_pru_r31_7" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -43.18 180)
+				(length 2.54)
+				(name "P8.41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2A_in" input line)
+				(alternate "gpio2_10" bidirectional line)
+				(alternate "gpmc_a4" output line)
+				(alternate "lcd_data4" bidirectional line)
+				(alternate "pr1_mii0_txd1" output line)
+				(alternate "pr1_pru1_pru_r30_4" output line)
+				(alternate "pr1_pru1_pru_r31_4" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -45.72 180)
+				(length 2.54)
+				(name "P8.42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eQEP2B_in" input line)
+				(alternate "gpio2_11" bidirectional line)
+				(alternate "gpmc_a5" output line)
+				(alternate "lcd_data5" bidirectional line)
+				(alternate "pr1_mii0_txd0" output line)
+				(alternate "pr1_pru1_pru_r30_5" output line)
+				(alternate "pr1_pru1_pru_r31_5" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -48.26 180)
+				(length 2.54)
+				(name "P8.43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm2_tripzone_input" input line)
+				(alternate "gpio2_8" bidirectional line)
+				(alternate "gpmc_a2" output line)
+				(alternate "lcd_data2" bidirectional line)
+				(alternate "pr1_pru1_pru_r30_2" output line)
+				(alternate "pr1_pru1_pru_r31_2" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -50.8 180)
+				(length 2.54)
+				(name "P8.44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm0_synco" output line)
+				(alternate "gpio2_9" bidirectional line)
+				(alternate "gpmc_a3" output line)
+				(alternate "lcd_data3" bidirectional line)
+				(alternate "pr1_mii0_txd2" output line)
+				(alternate "pr1_pru1_pru_r30_3" output line)
+				(alternate "pr1_pru1_pru_r31_3" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -53.34 180)
+				(length 2.54)
+				(name "P8.45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm2A" output line)
+				(alternate "gpio2_6" bidirectional line)
+				(alternate "gpmc_a0" output line)
+				(alternate "lcd_data0" bidirectional line)
+				(alternate "pr1_mii_mt0_clk" input line)
+				(alternate "pr1_pru1_pru_r30_0" output line)
+				(alternate "pr1_pru1_pru_r31_0" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 -55.88 180)
+				(length 2.54)
+				(name "P8.46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm2B" output line)
+				(alternate "gpio2_7" bidirectional line)
+				(alternate "gpmc_a1" output line)
+				(alternate "lcd_data1" bidirectional line)
+				(alternate "pr1_mii0_txen" output line)
+				(alternate "pr1_pru1_pru_r30_1" output line)
+				(alternate "pr1_pru1_pru_r31_1" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 31.75 0)
+				(length 2.54)
+				(name "P9.11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "57"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gmii2_crs" input line)
+				(alternate "gpio0_30" bidirectional line)
+				(alternate "gpmc_csn4" output line)
+				(alternate "gpmc_wait0" input line)
+				(alternate "mmc1_sdcd" input line)
+				(alternate "pr1_mii1_col" input line)
+				(alternate "rmii2_crs_dv" input line)
+				(alternate "uart4_rxd" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 29.21 0)
+				(length 2.54)
+				(name "P9.12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "58"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gmii2_col" input line)
+				(alternate "gpio1_28" bidirectional line)
+				(alternate "gpmc_be1n" output line)
+				(alternate "gpmc_csn6" output line)
+				(alternate "gpmc_dir" output line)
+				(alternate "mcasp0_aclkr" bidirectional line)
+				(alternate "mmc2_dat3" bidirectional line)
+				(alternate "pr1_mii1_rxlink" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 26.67 0)
+				(length 2.54)
+				(name "P9.13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "59"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "gmii2_rxerr" input line)
+				(alternate "gpio0_31" bidirectional line)
+				(alternate "gpmc_csn5" output line)
+				(alternate "gpmc_wpn" output line)
+				(alternate "mmc2_sdcd" input line)
+				(alternate "pr1_mii1_txen" output line)
+				(alternate "rmii2_rxerr" input line)
+				(alternate "uart4_txd" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 24.13 0)
+				(length 2.54)
+				(name "P9.14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "60"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm1A" output line)
+				(alternate "gmii2_txd3" output line)
+				(alternate "gpio1_18" bidirectional line)
+				(alternate "gpmc_a18" output line)
+				(alternate "gpmc_a2" output line)
+				(alternate "mmc2_dat1" bidirectional line)
+				(alternate "pr1_mii1_txd2" output line)
+				(alternate "rgmii2_td3" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 21.59 0)
+				(length 2.54)
+				(name "P9.15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "61"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm1_tripzone_input" input line)
+				(alternate "gmii2_txen" output line)
+				(alternate "gpio1_16" bidirectional line)
+				(alternate "gpmc_a0" output line)
+				(alternate "gpmc_a16" output line)
+				(alternate "pr1_mii_mt1_clk" input line)
+				(alternate "rmii2_tctl" output line)
+				(alternate "rmii2_txen" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 19.05 0)
+				(length 2.54)
+				(name "P9.16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "62"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm1B" output line)
+				(alternate "gmii2_txd2" output line)
+				(alternate "gpio1_19" bidirectional line)
+				(alternate "gpmc_a19" output line)
+				(alternate "gpmc_a3" output line)
+				(alternate "mmc2_dat2" bidirectional line)
+				(alternate "pr1_mii1_txd1" output line)
+				(alternate "rgmii2_td2" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 16.51 0)
+				(length 2.54)
+				(name "P9.17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "63"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C1_SCL" bidirectional line)
+				(alternate "ehrpwm0_synci" input line)
+				(alternate "gpio0_5" bidirectional line)
+				(alternate "mmc2_sdwp" input line)
+				(alternate "pr1_edio_data_in1" input line)
+				(alternate "pr1_edio_data_out1" output line)
+				(alternate "pr1_uart0_txd" output line)
+				(alternate "spi0_cs0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -25.4 13.97 0)
+				(length 2.54)
+				(name "P9.18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "64"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C1_SDA" bidirectional line)
+				(alternate "ehrpwm0_tripzone_input" input line)
+				(alternate "gpio0_4" bidirectional line)
+				(alternate "mmc1_sdwp" input line)
+				(alternate "pr1_edio_data_in0" input line)
+				(alternate "pr1_edio_data_out0" output line)
+				(alternate "pr1_uart0_rxd" input line)
+				(alternate "spi0_d1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -25.4 11.43 0)
+				(length 2.54)
+				(name "P9.19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "65"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "dcan0_rx" input line)
+				(alternate "gpio0_13" bidirectional line)
+				(alternate "pr1_edc_latch1_in" input line)
+				(alternate "pr1_uart0_rts_n" output line)
+				(alternate "spi1_cs1" bidirectional line)
+				(alternate "timer5" bidirectional line)
+				(alternate "uart1_rtsn" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 8.89 0)
+				(length 2.54)
+				(name "P9.20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "66"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "dcan0_tx" output line)
+				(alternate "gpio0_12" bidirectional line)
+				(alternate "pr1_edc_latch0_in" input line)
+				(alternate "pr1_uart0_cts_n" input line)
+				(alternate "spi1_cs0" bidirectional line)
+				(alternate "timer6" bidirectional line)
+				(alternate "uart1_ctsn" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 6.35 0)
+				(length 2.54)
+				(name "P9.21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "67"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EMU3" bidirectional line)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "ehrpwm0B" output line)
+				(alternate "gpio0_3" bidirectional line)
+				(alternate "pr1_edio_latch_in" input line)
+				(alternate "pr1_uart0_rts_n" output line)
+				(alternate "spi0_d0" bidirectional line)
+				(alternate "uart2_txd" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 3.81 0)
+				(length 2.54)
+				(name "P9.22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "68"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EMU2" bidirectional line)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "ehrpwm0A" output line)
+				(alternate "gpio0_2" bidirectional line)
+				(alternate "pr1_edio_sof" output line)
+				(alternate "pr1_uart0_cts_n" input line)
+				(alternate "spi0_sclk" bidirectional line)
+				(alternate "uart2_rxd" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 1.27 0)
+				(length 2.54)
+				(name "P9.23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "69"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm0_synco" output line)
+				(alternate "gmii2_rxdv" input line)
+				(alternate "gpio1_17" bidirectional line)
+				(alternate "gpmc_a1" output line)
+				(alternate "gpmc_a17" output line)
+				(alternate "mmc2_dat0" bidirectional line)
+				(alternate "pr1_mii1_txd3" output line)
+				(alternate "rgmii2_rctl" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -1.27 0)
+				(length 2.54)
+				(name "P9.24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "70"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C1_SCL" bidirectional line)
+				(alternate "dcan1_rx" input line)
+				(alternate "gpio0_15" bidirectional line)
+				(alternate "mmc2_sdwp" input line)
+				(alternate "pr1_pru0_pru_r31_16" input line)
+				(alternate "pr1_uart0_txd" output line)
+				(alternate "uart1_txd" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 -3.81 0)
+				(length 2.54)
+				(name "P9.25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "71"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EMU4" bidirectional line)
+				(alternate "eQEP0_strobe" bidirectional line)
+				(alternate "gpio3_21" bidirectional line)
+				(alternate "mcasp0_ahclkx" bidirectional line)
+				(alternate "mcasp0_axr3" bidirectional line)
+				(alternate "mcasp1_axr1" bidirectional line)
+				(alternate "pr1_pru0_pru_r30_7" output line)
+				(alternate "pr1_pru0_pru_r31_7" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -6.35 0)
+				(length 2.54)
+				(name "P9.26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "72"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "I2C1_SDA" bidirectional line)
+				(alternate "dcan1_tx" output line)
+				(alternate "gpio0_14" bidirectional line)
+				(alternate "mmc1_sdwp" input line)
+				(alternate "pr1_pru1_pru_r31_16" input line)
+				(alternate "pr1_uart0_rxd" input line)
+				(alternate "uart1_rxd" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -8.89 0)
+				(length 2.54)
+				(name "P9.27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "73"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EMU2" bidirectional line)
+				(alternate "eQEP0B_in" input line)
+				(alternate "gpio3_19" bidirectional line)
+				(alternate "mcasp0_axr3" bidirectional line)
+				(alternate "mcasp0_fsr" bidirectional line)
+				(alternate "mcasp1_fsx" bidirectional line)
+				(alternate "pr1_pru0_pru_r30_5" output line)
+				(alternate "pr1_pru0_pru_r31_5" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -11.43 0)
+				(length 2.54)
+				(name "P9.28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "74"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eCAP2_in_PWM2_out" bidirectional line)
+				(alternate "ehrpwm0_synci" input line)
+				(alternate "gpio3_17" bidirectional line)
+				(alternate "mcasp0_ahclkr" bidirectional line)
+				(alternate "mcasp0_axr2" bidirectional line)
+				(alternate "pr1_pru0_pru_r30_3" output line)
+				(alternate "pr1_pru0_pru_r31_3" input line)
+				(alternate "spi1_cs0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -25.4 -13.97 0)
+				(length 2.54)
+				(name "P9.29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "75"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm0B" output line)
+				(alternate "gpio3_15" bidirectional line)
+				(alternate "mcasp0_fsx" bidirectional line)
+				(alternate "mmc1_sdcd" input line)
+				(alternate "pr1_pru0_pru_r30_1" output line)
+				(alternate "pr1_pru0_pru_r31_1" input line)
+				(alternate "spi1_d0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -25.4 -16.51 0)
+				(length 2.54)
+				(name "P9.30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "76"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm0_tripzone_input" input line)
+				(alternate "gpio3_16" bidirectional line)
+				(alternate "mcasp0_axr0" bidirectional line)
+				(alternate "mmc2_sdcd" input line)
+				(alternate "pr1_pru0_pru_r30_2" output line)
+				(alternate "pr1_pru0_pru_r31_2" input line)
+				(alternate "spi1_d1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -25.4 -19.05 0)
+				(length 2.54)
+				(name "P9.31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "77"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ehrpwm0A" output line)
+				(alternate "gpio3_14" bidirectional line)
+				(alternate "mcasp0_aclkx" bidirectional line)
+				(alternate "mmc0_sdcd" input line)
+				(alternate "pr1_pru0_pru_r30_0" output line)
+				(alternate "pr1_pru0_pru_r31_0" input line)
+				(alternate "spi1_sclk" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -25.4 -21.59 0)
+				(length 2.54)
+				(name "P9.41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "87"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EMU3" bidirectional line)
+				(alternate "clkout2" output line)
+				(alternate "gpio0_20" bidirectional line)
+				(alternate "pr1_pru0_pru_r31_16" input line)
+				(alternate "tclkin" input line)
+				(alternate "timer7" bidirectional line)
+				(alternate "xdma_event_intr1" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -24.13 0)
+				(length 2.54)
+				(name "P9.42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "88"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "eCAP0_in_PWM0_out" bidirectional line)
+				(alternate "gpio0_7" bidirectional line)
+				(alternate "mmc0_sdwp" input line)
+				(alternate "pr1_ecap0_ecap_capin_apwm_o" bidirectional line)
+				(alternate "spi1_cs1" bidirectional line)
+				(alternate "spi1_sclk" bidirectional line)
+				(alternate "uart3_txd" output line)
+				(alternate "xdma_event_intr2" input line)
+			)
+		)
+		(symbol "BeagleBoneBlack_0_1"
+			(rectangle
+				(start -22.86 59.69)
+				(end 22.86 -60.96)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "BeagleBoneBlack_1_0"
+			(pin input line
+				(at -25.4 45.72 0)
+				(length 2.54)
+				(name "PWR_BUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "55"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 43.18 0)
+				(length 2.54)
+				(name "SYS_RESETn"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "56"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -6.35 62.23 270)
+				(length 2.54)
+				(name "VADC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "78"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 -44.45 0)
+				(length 2.54)
+				(name "AIN4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "79"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 -63.5 90)
+				(length 2.54)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "80"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 -49.53 0)
+				(length 2.54)
+				(name "AIN6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "81"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 -46.99 0)
+				(length 2.54)
+				(name "AIN5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "82"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 -39.37 0)
+				(length 2.54)
+				(name "AIN2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "83"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 -41.91 0)
+				(length 2.54)
+				(name "AIN3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "84"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 -34.29 0)
+				(length 2.54)
+				(name "AIN0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "85"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -25.4 -36.83 0)
+				(length 2.54)
+				(name "AIN1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "86"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 7.62 62.23 270)
+				(length 2.54)
+				(name "DC_3.3V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[49,50]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 62.23 270)
+				(length 2.54)
+				(name "VDD_5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[51,52]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 12.7 62.23 270)
+				(length 2.54)
+				(name "SYS_5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[53,54]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "BeagleBoneBlack_1_1"
+			(pin power_in line
+				(at 10.16 -63.5 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "[1,2,47,48,89-92]"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "PocketBeagle2"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "A"
+			(at -22.86 -54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PocketBeagle2"
+			(at 22.86 -54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Module:BeagleBoard_PocketBeagle"
+			(at 1.524 -0.254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://docs.beagleboard.org/pocketbeagle-2.pdf"
+			(at 0.508 -7.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Singleboard computer, AM62x SoC, 512MB RAM"
+			(at -0.508 -4.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SoC Datasheet" "https://www.ti.com/lit/pdf/SPRSP58"
+			(at -0.508 -11.684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "beagleboard pocketbeagle2"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "BeagleBoard*PocketBeagle*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PocketBeagle2_0_1"
+			(rectangle
+				(start -22.86 53.34)
+				(end 22.86 -53.34)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "PocketBeagle2_1_1"
+			(pin power_in line
+				(at -12.7 55.88 270)
+				(length 2.54)
+				(name "VIN_5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 40.64 0)
+				(length 2.54)
+				(name "P1.02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC_CH6" bidirectional line)
+				(alternate "AUDIO_EXT_REFCLK0" bidirectional line)
+				(alternate "EHRPWM1_B" bidirectional line)
+				(alternate "EQEP0_I" bidirectional line)
+				(alternate "GPIO0_87" bidirectional line)
+				(alternate "GPIO1_10" bidirectional line)
+				(alternate "MCASP0_AXR0" bidirectional line)
+				(alternate "MCASP2_AXR4" bidirectional line)
+				(alternate "PA16" bidirectional line)
+				(alternate "PR0_ECAP0_IN_APWM_OUT" bidirectional line)
+				(alternate "PR0_PRU1_GPI0" input line)
+				(alternate "PR0_PRU1_GPO0" output line)
+				(alternate "PR0_UART0_TXD" output line)
+				(alternate "RGMII2_TX_CTL" output line)
+				(alternate "RMII2_TX_EN" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 38.1 0)
+				(length 2.54)
+				(name "P1.03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO1_51" bidirectional line)
+				(alternate "USB1_DRVVBUS" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 35.56 0)
+				(length 2.54)
+				(name "P1.04"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "AUDIO_EXT_REFCLK1" bidirectional line)
+				(alternate "EQEP1_B" input line)
+				(alternate "GPIO0_89" bidirectional line)
+				(alternate "GPIO1_12" bidirectional line)
+				(alternate "MCASP0_AFSX" bidirectional line)
+				(alternate "MCASP2_AXR6" bidirectional line)
+				(alternate "PR0_PRU1_GPI2" input line)
+				(alternate "PR0_PRU1_GPO2" output line)
+				(alternate "RGMII2_TD0" output line)
+				(alternate "RMII2_TXD0" output line)
+				(alternate "SPI2_CS3" bidirectional line)
+			)
+			(pin power_in line
+				(at -25.4 -35.56 0)
+				(length 2.54)
+				(name "USB1_VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 33.02 0)
+				(length 2.54)
+				(name "P1.06"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EHRPWM0_A" bidirectional line)
+				(alternate "EQEP1_S" bidirectional line)
+				(alternate "GPIO0_78" bidirectional line)
+				(alternate "GPIO1_13" bidirectional line)
+				(alternate "MCASP0_AFSR" bidirectional line)
+				(alternate "PR0_UART0_TXD" output line)
+				(alternate "RGMII1_TD3" output line)
+				(alternate "SPI2_CS0" bidirectional line)
+				(alternate "UART1_RXD" input line)
+			)
+			(pin power_in line
+				(at -10.16 55.88 270)
+				(length 2.54)
+				(name "VIN_USB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 30.48 0)
+				(length 2.54)
+				(name "P1.08"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EHRPWM0_B" bidirectional line)
+				(alternate "EQEP1_I" bidirectional line)
+				(alternate "GPIO1_14" bidirectional line)
+				(alternate "MCASP0_ACLKR" bidirectional line)
+				(alternate "SPI2_CLK" bidirectional line)
+				(alternate "UART1_TXD" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 -38.1 0)
+				(length 2.54)
+				(name "USB1_DN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 27.94 0)
+				(length 2.54)
+				(name "P1.10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CLKOUT0" output line)
+				(alternate "CP_GEMAC_CPTS0_RFT_CLK" input line)
+				(alternate "ECAP0_IN_APWM_OUT" bidirectional line)
+				(alternate "ECAP1_IN_APWM_OUT" bidirectional line)
+				(alternate "EQEP0_A" input line)
+				(alternate "EXT_REFCLK1" input line)
+				(alternate "GPIO1_30" bidirectional line)
+				(alternate "GPIO1_7" bidirectional line)
+				(alternate "MCASP0_AXR3" bidirectional line)
+				(alternate "PR0_IEP0_EDIO_DATA_IN_OUT28" bidirectional line)
+				(alternate "PR0_UART0_RXD" output line)
+				(alternate "SPI2_CS3" bidirectional line)
+				(alternate "SPI2_D0" bidirectional line)
+				(alternate "SYNC1_OUT" output line)
+				(alternate "SYSCLKOUT0" output line)
+				(alternate "TIMER_IO4" bidirectional line)
+				(alternate "UART1_CTSn" input line)
+				(alternate "UART6_RXD" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -40.64 0)
+				(length 2.54)
+				(name "USB1_DP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 25.4 0)
+				(length 2.54)
+				(name "P1.12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ECAP2_IN_APWM_OUT " bidirectional line)
+				(alternate "EQEP0_B" input line)
+				(alternate "GPIO0_77" bidirectional line)
+				(alternate "GPIO1_8" bidirectional line)
+				(alternate "MCASP0_AXR2" bidirectional line)
+				(alternate "PR0_IEP0_EDIO_DATA_IN_OUT29" bidirectional line)
+				(alternate "PR0_UART0_RXD" input line)
+				(alternate "PR0_UART0_TXD" output line)
+				(alternate "RGMII1_TD2" output line)
+				(alternate "SPI2_D1" bidirectional line)
+				(alternate "UART1_RTSn" output line)
+				(alternate "UART6_TXD" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 22.86 0)
+				(length 2.54)
+				(name "P1.13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_36" bidirectional line)
+				(alternate "GPMC0_BE1n" output line)
+				(alternate "MCASP2_AXR12" bidirectional line)
+				(alternate "PR0_PRU0_GPI13" input line)
+				(alternate "PR0_PRU0_GPO13" bidirectional line)
+				(alternate "TRC_DATA11" output line)
+			)
+			(pin power_out line
+				(at 5.08 55.88 270)
+				(length 2.54)
+				(name "VDD_3V3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -55.88 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -55.88 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -55.88 90)
+				(length 2.54)
+				(name "AIN_REFN/GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -55.88 90)
+				(length 2.54)
+				(name "AIN_REFP/VDD_3V3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 20.32 0)
+				(length 2.54)
+				(name "P1.19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC_CH0" input line)
+				(alternate "GPIO1_1" bidirectional line)
+				(alternate "MCASP2_AXR3" bidirectional line)
+				(alternate "PA26" bidirectional line)
+				(alternate "PR0_PRU0_GPI0" input line)
+				(alternate "PR0_PRU0_GPO0" bidirectional line)
+				(alternate "RGMII2_RX_CTL" input line)
+				(alternate "RMII2_RX_ER" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 17.78 0)
+				(length 2.54)
+				(name "P1.20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_50" bidirectional line)
+				(alternate "GPMC0_A5" tri_state line)
+				(alternate "PR0_PRU0_GPI13" input line)
+				(alternate "PR0_PRU0_GPO13" bidirectional line)
+				(alternate "PR0_PRU1_GPI5" input line)
+				(alternate "PR0_PRU1_GPO5" output line)
+				(alternate "UART4_TXD" output line)
+				(alternate "VOUT0_DATA5" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 15.24 0)
+				(length 2.54)
+				(name "P1.21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC_CH1" input line)
+				(alternate "AUDIO_EXT_REFCLK0" bidirectional line)
+				(alternate "EQEP2_B" input line)
+				(alternate "GPIO1_6" bidirectional line)
+				(alternate "PA25" bidirectional line)
+				(alternate "PR0_PRU0_GPI16" input line)
+				(alternate "PR0_PRU0_GPO16" bidirectional line)
+				(alternate "PR0_UART0_TXD" output line)
+				(alternate "RGMII2_RD3" input line)
+			)
+			(pin passive line
+				(at 2.54 -55.88 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 12.7 0)
+				(length 2.54)
+				(name "P1.23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC_CH2" input line)
+				(alternate "EQEP2_A" input line)
+				(alternate "GPIO1_5" bidirectional line)
+				(alternate "MCASP2_AXR0" bidirectional line)
+				(alternate "PA24" bidirectional line)
+				(alternate "PR0_PRU0_GPI4" input line)
+				(alternate "PR0_PRU0_GPO4" bidirectional line)
+				(alternate "PR0_UART0_RXD" input line)
+				(alternate "RGMII2_RD2" input line)
+			)
+			(pin power_out line
+				(at 10.16 55.88 270)
+				(length 2.54)
+				(name "VOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 10.16 0)
+				(length 2.54)
+				(name "P1.25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC_CH3" input line)
+				(alternate "GPIO1_4" bidirectional line)
+				(alternate "MCASP2_AFSR" bidirectional line)
+				(alternate "MCASP2_AXR7" bidirectional line)
+				(alternate "PA22" bidirectional line)
+				(alternate "PR0_PRU0_GPI3" input line)
+				(alternate "PR0_PRU0_GPO3" bidirectional line)
+				(alternate "RGMII2_RD1" input line)
+				(alternate "RMII2_RXD1" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 7.62 0)
+				(length 2.54)
+				(name "P1.26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_44" bidirectional line)
+				(alternate "GPMC0_A20" output line)
+				(alternate "GPMC0_CSn3" output line)
+				(alternate "I2C2_SDA" bidirectional line)
+				(alternate "MCASP1_ACLKR" bidirectional line)
+				(alternate "MCASP1_AXR5" bidirectional line)
+				(alternate "MCU_GPIO0_13" bidirectional line)
+				(alternate "MCU_MCAN0_TX" output line)
+				(alternate "MCU_SPI0_CS3" bidirectional line)
+				(alternate "TRC_DATA18" output line)
+				(alternate "UART4_TXD" output line)
+				(alternate "WKUP_TIMER_IO0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at -25.4 5.08 0)
+				(length 2.54)
+				(name "P1.27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ADC_CH4" input line)
+				(alternate "GPIO1_3" bidirectional line)
+				(alternate "MCASP2_AXR2" bidirectional line)
+				(alternate "PA21" bidirectional line)
+				(alternate "PR0_PRU0_GPI2" input line)
+				(alternate "PR0_PRU0_GPO2" bidirectional line)
+				(alternate "PR0_UART0_RTSn" output line)
+				(alternate "RGMII2_RD0" input line)
+				(alternate "RMII2_RXD0" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 2.54 0)
+				(length 2.54)
+				(name "P1.28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_43" bidirectional line)
+				(alternate "GPMC0_CSn2" output line)
+				(alternate "I2C2_SCL" bidirectional line)
+				(alternate "MCASP1_AFSR" bidirectional line)
+				(alternate "MCASP1_AXR4" bidirectional line)
+				(alternate "MCU_GPIO0_14" bidirectional line)
+				(alternate "MCU_MCAN0_RX" input line)
+				(alternate "MCU_SPI1_CS3" bidirectional line)
+				(alternate "MCU_TIMER_IO0" bidirectional line)
+				(alternate "PR0_PRU0_GPI19" input line)
+				(alternate "PR0_PRU0_GPO19" bidirectional line)
+				(alternate "TRC_DATA17" output line)
+				(alternate "UART4_RXD" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 0 0)
+				(length 2.54)
+				(name "P1.29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_62" bidirectional line)
+				(alternate "GPMC0_A17" output line)
+				(alternate "PR0_PRU0_GPI7" input line)
+				(alternate "PR0_PRU0_GPO7" bidirectional line)
+				(alternate "PR0_PRU1_GPI17" input line)
+				(alternate "PR0_PRU1_GPO17" output line)
+				(alternate "UART3_CTSn" input line)
+				(alternate "VOUT0_DE" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 -2.54 0)
+				(length 2.54)
+				(name "P1.30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ECAP2_IN_APWM_OUT" bidirectional line)
+				(alternate "EHRPWM2_B" bidirectional line)
+				(alternate "GPIO1_21" bidirectional line)
+				(alternate "SPI2_D1" bidirectional line)
+				(alternate "UART0_TXD" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 -5.08 0)
+				(length 2.54)
+				(name "P1.31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_59" bidirectional line)
+				(alternate "GPMC0_A14" output line)
+				(alternate "PR0_PRU0_GPI4" input line)
+				(alternate "PR0_PRU0_GPO4" bidirectional line)
+				(alternate "PR0_PRU1_GPI13" input line)
+				(alternate "PR0_PRU1_GPO13" output line)
+				(alternate "UART4_RTSn" output line)
+				(alternate "VOUT0_DATA14" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 -7.62 0)
+				(length 2.54)
+				(name "P1.32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ECAP1_IN_APWM_OUT" bidirectional line)
+				(alternate "EHRPWM2_A" bidirectional line)
+				(alternate "GPIO1_20" bidirectional line)
+				(alternate "SPI2_D0" bidirectional line)
+				(alternate "UART0_RXD" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -10.16 0)
+				(length 2.54)
+				(name "P1.33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EHRPWM0_SYNCO" output line)
+				(alternate "EHRPWM2_B" bidirectional line)
+				(alternate "GPIO0_56" bidirectional line)
+				(alternate "GPIO1_29" bidirectional line)
+				(alternate "GPMC0_A11" output line)
+				(alternate "I2C1_SDA" bidirectional line)
+				(alternate "MMC2_SDWP" input line)
+				(alternate "PR0_PRU0_GPI1" input line)
+				(alternate "PR0_PRU0_GPO1" bidirectional line)
+				(alternate "PR0_PRU1_GPI10" input line)
+				(alternate "PR0_PRU1_GPO10" output line)
+				(alternate "SPI2_CLK" bidirectional line)
+				(alternate "TIMER_IO1" bidirectional line)
+				(alternate "UART1_TXD" output line)
+				(alternate "UART6_CTSn" input line)
+				(alternate "VOUT0_DATA11" output line)
+			)
+			(pin bidirectional line
+				(at -25.4 -12.7 0)
+				(length 2.54)
+				(name "P1.34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO1_2" bidirectional line)
+				(alternate "MCASP2_AXR1" bidirectional line)
+				(alternate "PR0_ECAP0_SYNC_IN" input line)
+				(alternate "PR0_PRU0_GPI1" input line)
+				(alternate "PR0_PRU0_GPO1" bidirectional line)
+				(alternate "RGMII2_RXC" input line)
+				(alternate "RMII2_REF_CLK" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -15.24 0)
+				(length 2.54)
+				(name "P1.35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_88" bidirectional line)
+				(alternate "MCASP2_AXR5" bidirectional line)
+				(alternate "PR0_PRU1_GPI1" input line)
+				(alternate "PR0_PRU1_GPO1" output line)
+				(alternate "RGMII2_TXC" bidirectional line)
+				(alternate "RMII2_CRS_DV" input line)
+			)
+			(pin bidirectional line
+				(at -25.4 -17.78 0)
+				(length 2.54)
+				(name "P1.36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EHRPWM0_SYNCI" input line)
+				(alternate "EHRPWM2_A" bidirectional line)
+				(alternate "GPIO0_55" bidirectional line)
+				(alternate "GPIO1_28" bidirectional line)
+				(alternate "GPMC0_A10" output line)
+				(alternate "I2C1_SCL" bidirectional line)
+				(alternate "MMC2_SDCD" input line)
+				(alternate "PR0_PRU0_GPI0" input line)
+				(alternate "PR0_PRU0_GPO0" bidirectional line)
+				(alternate "PR0_PRU1_GPI9" input line)
+				(alternate "PR0_PRU1_GPO9" output line)
+				(alternate "SPI2_CS1" bidirectional line)
+				(alternate "TIMER_IO0" bidirectional line)
+				(alternate "UART1_RXD" input line)
+				(alternate "UART6_RTSn" output line)
+				(alternate "VOUT0_DATA10" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 40.64 180)
+				(length 2.54)
+				(name "P2.01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ECAP2_IN_APWM_OUT" bidirectional line)
+				(alternate "EQEP1_A" input line)
+				(alternate "GPIO0_86" bidirectional line)
+				(alternate "GPIO1_11" bidirectional line)
+				(alternate "MCASP0_ACLKX" bidirectional line)
+				(alternate "MDIO0_MDC" output line)
+				(alternate "SPI2_CS1" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 38.1 180)
+				(length 2.54)
+				(name "P2.02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_45" bidirectional line)
+				(alternate "GPMC0_A0" output line)
+				(alternate "PR0_PRU0_GPI8" input line)
+				(alternate "PR0_PRU0_GPO8" bidirectional line)
+				(alternate "PR0_PRU1_GPI0" input line)
+				(alternate "PR0_PRU1_GPO0" output line)
+				(alternate "UART2_RXD" input line)
+				(alternate "VOUT0_DATA0" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 35.56 180)
+				(length 2.54)
+				(name "P2.03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "ECAP1_IN_APWM_OUT" bidirectional line)
+				(alternate "EHRPWM1_A" bidirectional line)
+				(alternate "EQEP0_S" bidirectional line)
+				(alternate "GPIO0_85" bidirectional line)
+				(alternate "GPIO1_9" bidirectional line)
+				(alternate "MCASP0_AXR1" bidirectional line)
+				(alternate "MDIO0_MDIO" bidirectional line)
+				(alternate "PR0_UART0_RXD" input line)
+				(alternate "SPI2_CS2" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 33.02 180)
+				(length 2.54)
+				(name "P2.04"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_46" bidirectional line)
+				(alternate "GPMC0_A1" output line)
+				(alternate "PR0_PRU0_GPI9" bidirectional line)
+				(alternate "PR0_PRU0_GPO9" bidirectional line)
+				(alternate "PR0_PRU1_GPI1" input line)
+				(alternate "PR0_PRU1_GPO1" output line)
+				(alternate "UART2_TXD" output line)
+				(alternate "VOUT0_DATA1" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 30.48 180)
+				(length 2.54)
+				(name "P2.05"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EHRPWM_TZn_IN3" input line)
+				(alternate "EQEP2_I" bidirectional line)
+				(alternate "GPIO1_24" bidirectional line)
+				(alternate "MCAN0_TX" output line)
+				(alternate "MCASP2_AXR0" bidirectional line)
+				(alternate "MCU_GPIO0_5" bidirectional line)
+				(alternate "MCU_UART0_RXD" input line)
+				(alternate "PR0_UART0_RXD" input line)
+				(alternate "SYNC2_OUT" output line)
+				(alternate "TIMER_IO2" bidirectional line)
+				(alternate "UART1_DTRn" output line)
+				(alternate "UART5_RXD" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 27.94 180)
+				(length 2.54)
+				(name "P2.06"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_47" bidirectional line)
+				(alternate "GPMC0_A2" output line)
+				(alternate "PR0_PRU0_GPI10" input line)
+				(alternate "PR0_PRU0_GPO10" bidirectional line)
+				(alternate "PR0_PRU1_GPI2" input line)
+				(alternate "PR0_PRU1_GPO2" output line)
+				(alternate "UART3_RXD" input line)
+				(alternate "VOUT0_DATA2" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 25.4 180)
+				(length 2.54)
+				(name "P2.07"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EHRPWM_TZn_IN4" input line)
+				(alternate "EQEP2_S" bidirectional line)
+				(alternate "GPIO1_25" bidirectional line)
+				(alternate "MCAN0_RX" input line)
+				(alternate "MCASP2_AXR1" bidirectional line)
+				(alternate "MCU_GPIO0_6" bidirectional line)
+				(alternate "MCU_UART0_TXD" output line)
+				(alternate "PR0_UART0_TXD" output line)
+				(alternate "SYNC3_OUT" output line)
+				(alternate "TIMER_IO3" bidirectional line)
+				(alternate "UART1_RIn" input line)
+				(alternate "UART5_TXD" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 22.86 180)
+				(length 2.54)
+				(name "P2.08"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_48" bidirectional line)
+				(alternate "GPMC0_A3" output line)
+				(alternate "PR0_PRU0_GPI11" input line)
+				(alternate "PR0_PRU0_GPO11" bidirectional line)
+				(alternate "PR0_PRU1_GPI3" input line)
+				(alternate "PR0_PRU1_GPO3" output line)
+				(alternate "UART3_TXD" output line)
+				(alternate "VOUT0_DATA3" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 20.32 180)
+				(length 2.54)
+				(name "P2.09"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "AUDIO_EXT_REFCLK0" bidirectional line)
+				(alternate "GPIO1_22" bidirectional line)
+				(alternate "I2C3_SCL" bidirectional line)
+				(alternate "MCASP2_AFSX" bidirectional line)
+				(alternate "MCU_GPIO0_16" bidirectional line)
+				(alternate "MCU_MCAN1_RX" input line)
+				(alternate "MCU_SPI0_CS2" bidirectional line)
+				(alternate "MCU_SPI1_CLK" bidirectional line)
+				(alternate "MCU_SPI1_CS2" bidirectional line)
+				(alternate "MCU_TIMER_IO3" bidirectional line)
+				(alternate "MMC2_SDCD" input line)
+				(alternate "PR0_ECAP0_SYNC_OUT" output line)
+				(alternate "SPI0_CS2" bidirectional line)
+				(alternate "TIMER_IO6" bidirectional line)
+				(alternate "UART0_CTSn" input line)
+				(alternate "UART2_RXD" input line)
+			)
+			(pin bidirectional line
+				(at 25.4 17.78 180)
+				(length 2.54)
+				(name "P2.10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EQEP2_I" bidirectional line)
+				(alternate "GPIO0_91" bidirectional line)
+				(alternate "MCASP2_AFSX" bidirectional line)
+				(alternate "PR0_ECAP0_IN_APWM_OUT" bidirectional line)
+				(alternate "PR0_PRU1_GPI4" input line)
+				(alternate "PR0_PRU1_GPO4" output line)
+				(alternate "RGMII2_TD2" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 15.24 180)
+				(length 2.54)
+				(name "P2.11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "AUDIO_EXT_REFCLK1" bidirectional line)
+				(alternate "GPIO1_23" bidirectional line)
+				(alternate "I2C3_SDA" bidirectional line)
+				(alternate "MCASP2_ACLKX" bidirectional line)
+				(alternate "MCU_EXT_REFCLK0" input line)
+				(alternate "MCU_GPIO0_15" bidirectional line)
+				(alternate "MCU_MCAN1_TX" output line)
+				(alternate "MCU_SPI1_CS1" bidirectional line)
+				(alternate "MCU_TIMER_IO2" bidirectional line)
+				(alternate "MMC2_SDWP" input line)
+				(alternate "PR0_ECAP0_IN_APWM_OUT" bidirectional line)
+				(alternate "SPI0_CS3" bidirectional line)
+				(alternate "TIMER_IO7" bidirectional line)
+				(alternate "UART0_RTSn" output line)
+				(alternate "UART2_TXD" output line)
+			)
+			(pin input line
+				(at -25.4 -27.94 0)
+				(length 2.54)
+				(name "PWR_BTN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 12.7 55.88 270)
+				(length 2.54)
+				(name "VOUT_SYS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "49"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 55.88 270)
+				(length 2.54)
+				(name "VBAT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "50"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -55.88 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "51"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -5.08 55.88 270)
+				(length 2.54)
+				(name "BAT_TEMP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "52"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 12.7 180)
+				(length 2.54)
+				(name "P2.17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "53"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_64" bidirectional line)
+				(alternate "GPMC0_A19" output line)
+				(alternate "PR0_ECAP0_IN_APWM_OUT" bidirectional line)
+				(alternate "PR0_PRU0_GPI19" input line)
+				(alternate "PR0_PRU0_GPO19" bidirectional line)
+				(alternate "PR0_PRU1_GPI19" input line)
+				(alternate "PR0_PRU1_GPO19" output line)
+				(alternate "UART2_CTSn" input line)
+				(alternate "VOUT0_PCLK" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 10.16 180)
+				(length 2.54)
+				(name "P2.18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "54"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_53" bidirectional line)
+				(alternate "GPMC0_A8" output line)
+				(alternate "PR0_PRU0_GPI17" input line)
+				(alternate "PR0_PRU0_GPO17" bidirectional line)
+				(alternate "PR0_PRU1_GPI16" input line)
+				(alternate "PR0_PRU1_GPO16" output line)
+				(alternate "UART6_RXD" input line)
+				(alternate "VOUT0_DATA8" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 7.62 180)
+				(length 2.54)
+				(name "P2.19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "55"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EQEP2_S" bidirectional line)
+				(alternate "GPIO1_0" bidirectional line)
+				(alternate "MCASP2_ACLKX" bidirectional line)
+				(alternate "PR0_ECAP0_SYNC_OUT" output line)
+				(alternate "PR0_PRU1_GPI16" input line)
+				(alternate "PR0_PRU1_GPO16" output line)
+				(alternate "PR0_UART0_CTSn" input line)
+				(alternate "RGMII2_TD3" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 5.08 180)
+				(length 2.54)
+				(name "P2.20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "56"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_49" bidirectional line)
+				(alternate "GPMC0_A4" output line)
+				(alternate "PR0_PRU0_GPI12" input line)
+				(alternate "PR0_PRU0_GPO12" bidirectional line)
+				(alternate "PR0_PRU1_GPI4" input line)
+				(alternate "PR0_PRU1_GPO4" output line)
+				(alternate "UART4_RXD" input line)
+				(alternate "VOUT0_DATA4" output line)
+			)
+			(pin passive line
+				(at 2.54 -55.88 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "57"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 2.54 180)
+				(length 2.54)
+				(name "P2.22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "58"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_63" bidirectional line)
+				(alternate "GPMC0_A18" output line)
+				(alternate "PR0_PRU0_GPI18" input line)
+				(alternate "PR0_PRU0_GPO18" bidirectional line)
+				(alternate "PR0_PRU1_GPI18" input line)
+				(alternate "PR0_PRU1_GPO18" output line)
+				(alternate "UART2_RTSn" output line)
+				(alternate "VOUT0_VSYNC" output line)
+			)
+			(pin power_out line
+				(at 7.62 55.88 270)
+				(length 2.54)
+				(name "VDD_3V3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "59"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 0 180)
+				(length 2.54)
+				(name "P2.24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "60"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_51" bidirectional line)
+				(alternate "GPMC0_A6" output line)
+				(alternate "PR0_PRU0_GPI14" input line)
+				(alternate "PR0_PRU0_GPO14" bidirectional line)
+				(alternate "PR0_PRU1_GPI6" input line)
+				(alternate "PR0_PRU1_GPO6" output line)
+				(alternate "UART5_RXD" input line)
+				(alternate "VOUT0_DATA6" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -2.54 180)
+				(length 2.54)
+				(name "P2.25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "61"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CP_GEMAC_CPTS0_HW2TSPUSH" input line)
+				(alternate "EHRPWM_TZn_IN0" input line)
+				(alternate "GPIO1_19" bidirectional line)
+				(alternate "SPI0_D1" bidirectional line)
+			)
+			(pin input line
+				(at -25.4 -25.4 0)
+				(length 2.54)
+				(name "~{RESET}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "62"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -5.08 180)
+				(length 2.54)
+				(name "P2.27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "63"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CP_GEMAC_CPTS0_HW1TSPUSH" input line)
+				(alternate "EHRPWM1_B" bidirectional line)
+				(alternate "GPIO1_18" bidirectional line)
+				(alternate "SPI0_D0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 -7.62 180)
+				(length 2.54)
+				(name "P2.28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "64"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_61" bidirectional line)
+				(alternate "GPMC0_A16" output line)
+				(alternate "PR0_PRU0_GPI6" input line)
+				(alternate "PR0_PRU0_GPO6" bidirectional line)
+				(alternate "PR0_PRU1_GPI15" input line)
+				(alternate "PR0_PRU1_GPO15" output line)
+				(alternate "UART3_RTSn" output line)
+				(alternate "VOUT0_HSYNC" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -10.16 180)
+				(length 2.54)
+				(name "P2.29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "65"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CP_GEMAC_CPTS0_TS_SYNC" output line)
+				(alternate "EHRPWM1_A" bidirectional line)
+				(alternate "EQEP2_S" bidirectional line)
+				(alternate "GPIO0_40" bidirectional line)
+				(alternate "GPIO1_17" bidirectional line)
+				(alternate "GPMC0_DIR" output line)
+				(alternate "MCASP2_AXR13" bidirectional line)
+				(alternate "PR0_ECAP0_IN_APWM_OUT" bidirectional line)
+				(alternate "PR0_PRU0_GPI16" input line)
+				(alternate "PR0_PRU0_GPO16" bidirectional line)
+				(alternate "SPI0_CLK" bidirectional line)
+				(alternate "TRC_DATA14" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -12.7 180)
+				(length 2.54)
+				(name "P2.30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "66"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_58" bidirectional line)
+				(alternate "GPMC0_A13" output line)
+				(alternate "PR0_PRU0_GPI3" input line)
+				(alternate "PR0_PRU0_GPO3" bidirectional line)
+				(alternate "PR0_PRU1_GPI12" input line)
+				(alternate "PR0_PRU1_GPO12" output line)
+				(alternate "UART5_CTSn" input line)
+				(alternate "VOUT0_DATA13" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -15.24 180)
+				(length 2.54)
+				(name "P2.31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "67"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "EHRPWM0_A" bidirectional line)
+				(alternate "GPIO0_90" bidirectional line)
+				(alternate "GPIO1_15" bidirectional line)
+				(alternate "MCASP2_ACLKR" bidirectional line)
+				(alternate "MCASP2_AXR8" bidirectional line)
+				(alternate "PR0_ECAP0_SYNC_IN" input line)
+				(alternate "PR0_PRU1_GPI3" input line)
+				(alternate "PR0_PRU1_GPO3" output line)
+				(alternate "RGMII2_TD1" output line)
+				(alternate "RMII2_TXD1" output line)
+				(alternate "SPI0_CS0" bidirectional line)
+			)
+			(pin bidirectional line
+				(at 25.4 -17.78 180)
+				(length 2.54)
+				(name "P2.32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "68"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_57" bidirectional line)
+				(alternate "GPMC0_A12" output line)
+				(alternate "PR0_PRU0_GPI2" input line)
+				(alternate "PR0_PRU0_GPO2" bidirectional line)
+				(alternate "PR0_PRU1_GPI11" input line)
+				(alternate "PR0_PRU1_GPO11" output line)
+				(alternate "UART5_RTSn" output line)
+				(alternate "VOUT0_DATA12" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -20.32 180)
+				(length 2.54)
+				(name "P2.33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "69"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_52" bidirectional line)
+				(alternate "GPMC0_A7" output line)
+				(alternate "PR0_PRU0_GPI15" input line)
+				(alternate "PR0_PRU0_GPO15" bidirectional line)
+				(alternate "PR0_PRU1_GPI7" input line)
+				(alternate "PR0_PRU1_GPO7" output line)
+				(alternate "UART5_TXD" output line)
+				(alternate "VOUT0_DATA7" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -22.86 180)
+				(length 2.54)
+				(name "P2.34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "70"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_60" bidirectional line)
+				(alternate "GPMC0_A15" output line)
+				(alternate "PR0_PRU0_GPI5" input line)
+				(alternate "PR0_PRU0_GPO5" bidirectional line)
+				(alternate "PR0_PRU1_GPI14" input line)
+				(alternate "PR0_PRU1_GPO14" output line)
+				(alternate "UART4_CTSn" input line)
+				(alternate "VOUT0_DATA15" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -25.4 180)
+				(length 2.54)
+				(name "P2.35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "71"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "GPIO0_54" bidirectional line)
+				(alternate "GPMC0_A9" output line)
+				(alternate "PR0_PRU0_GPI16" input line)
+				(alternate "PR0_PRU0_GPO16" bidirectional line)
+				(alternate "PR0_PRU1_GPI8" input line)
+				(alternate "PR0_PRU1_GPO8" output line)
+				(alternate "UART6_TXD" output line)
+				(alternate "VOUT0_DATA9" output line)
+			)
+			(pin bidirectional line
+				(at 25.4 -27.94 180)
+				(length 2.54)
+				(name "P2.36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "72"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "CP_GEMAC_CPTS0_TS_COMP" output line)
+				(alternate "ECAP0_IN_APWM_OUT" bidirectional line)
+				(alternate "EHRPWM0_B" bidirectional line)
+				(alternate "EHRPWM_TZn_IN5" input line)
+				(alternate "GPIO1_16" bidirectional line)
+				(alternate "SPI0_CS1" bidirectional line)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
