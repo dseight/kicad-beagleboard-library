@@ -1,0 +1,7 @@
+[tool.ruff]
+# Actually target 3.6, but 3.7 is the oldest available version in ruff
+target-version = "py37"
+
+[tool.ruff.lint]
+# Python 3.6 has no support for "from __future__ import annotations"
+ignore = ["FA100"]
