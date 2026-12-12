@@ -4,8 +4,7 @@ import argparse
 import json
 import re
 import sys
-
-from typing import Any, Dict, List, Union, NamedTuple
+from typing import Any, Dict, List, NamedTuple, Union
 
 
 class AlternatePin(NamedTuple):
@@ -25,8 +24,6 @@ Node = Union[str, int, float, "Symbol", List[Any]]
 
 class Symbol(str):
     """Represents an unquoted Lisp-like symbol in an S-expression."""
-
-    ...
 
 
 def _parse_sym(val: str) -> Union[int, float, str, Symbol]:
